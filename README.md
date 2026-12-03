@@ -1,4 +1,4 @@
-# urbanheatisland
+# urbanheatisland <img src="man/figures/logo.png" align="right" height="139" alt="urbanheatisland logo" />
 
 Land Surface Temperature (LST) acquisition, interpolated air temperature
 surfaces, urban heat island (UHI) metrics, and local spatial hotspot
