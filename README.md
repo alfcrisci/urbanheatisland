@@ -1,5 +1,7 @@
 # urbanheatisland <img src="man/figures/logo.png" align="right" height="139" alt="urbanheatisland logo" />
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24504073.svg)](https://doi.org/10.5281/zenodo.24504073)
+
 Land Surface Temperature (LST) acquisition, interpolated air temperature
 surfaces, urban heat island (UHI) metrics, and local spatial hotspot
 analysis on raster grids — built for CNR-IBE biometeorology and urban heat
